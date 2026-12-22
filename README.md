@@ -2,7 +2,7 @@
  
  Name: Akshad Nagare
 
-Branch: INT MTECH CSE(CYBERSECURITY)
+Branch:CSE(CYBERSECURITY)
 
 📌 Project Overview This repository contains the full documentation and deliverables for the Student Digital Ambassador Program. As an aspiring AI/ML professional, I have used this project to build a secure, professional, and impactful digital identity. Each module focuses on a different pillar of digital literacy, from technical portfolio building to advanced cybersecurity awareness.
 
